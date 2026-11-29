@@ -89,3 +89,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Quiz: who does Sheeta meet in Castle in the Sky? (answer Pazu)
 - Poll: South Park, Butters or Randy?
 - Quiz: how many elements in Genshin Impact? (answer 7)
+
+## 2026-11-29
+- News: "The Story of Studio Ghibli" immersive exhibition opens Dec 18 at Gardens by the Bay, Singapore (12 worlds, runs to Jul 2027)
+- Vote: which Genshin traveler to stitch next? Paimon, Venti, Xiao, Nahida
+- News: My Neighbor Totoro London stage play final extension ends Jan 10, 2027
+- Poll: JJK first-year, Yuji or Megumi?
+- Quiz: what color is Tanjiro's Nichirin blade? (answer black)
