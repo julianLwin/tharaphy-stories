@@ -96,3 +96,9 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - News: My Neighbor Totoro London stage play final extension ends Jan 10, 2027
 - Poll: JJK first-year, Yuji or Megumi?
 - Quiz: what color is Tanjiro's Nichirin blade? (answer black)
+
+## 2026-12-01
+- News: Ghibli Park Feb 2027 ticket reservations open Dec 10, 2pm JST (park closed Nov 30–Dec 8)
+- Poll: Chainsaw Man, Denji or Power?
+- Quiz: One Piece, Luffy's favorite food? (answer meat)
+- Vote: which Boruto crew member next? Boruto, Sarada, Mitsuki, Kawaki
