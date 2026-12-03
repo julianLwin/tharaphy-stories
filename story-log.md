@@ -102,3 +102,9 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Poll: Chainsaw Man, Denji or Power?
 - Quiz: One Piece, Luffy's favorite food? (answer meat)
 - Vote: which Boruto crew member next? Boruto, Sarada, Mitsuki, Kawaki
+
+## 2026-12-03
+- News: Genshin 7.3 Special Program livestream Fri Dec 4, 7am ET (update reported for Dec 16)
+- News: Attack on Titan 3 game (Dec 10) gets a MAPPA-made opening sequence in a later update
+- Poll: Ghibli world to live in, Totoro's forest or Spirited Away
+- Quiz: JJK, how many fingers does Sukuna have? (answer 20)
