@@ -108,3 +108,9 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - News: Attack on Titan 3 game (Dec 10) gets a MAPPA-made opening sequence in a later update
 - Poll: Ghibli world to live in, Totoro's forest or Spirited Away
 - Quiz: JJK, how many fingers does Sukuna have? (answer 20)
+
+## 2026-12-05
+- News: Genshin 7.3 (livestream Dec 4) update lands Dec 16, Tsaritsa and Danica headline first banner
+- Poll: Chainsaw Man, Makima or Reze?
+- Quiz: Ghibli, which hero is a pig pilot? (answer Porco Rosso)
+- Quiz: Demon Slayer, which breathing style does Zenitsu use? (answer Thunder)
