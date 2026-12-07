@@ -114,3 +114,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Poll: Chainsaw Man, Makima or Reze?
 - Quiz: Ghibli, which hero is a pig pilot? (answer Porco Rosso)
 - Quiz: Demon Slayer, which breathing style does Zenitsu use? (answer Thunder)
+
+## 2026-12-07
+- News: Demon Slayer x Marugame Udon collab in Japan starts Dec 8 (Zenitsu thunder tempura; runs to Jan 11, 2027)
+- News: One Piece Wano Country Part 1 coming to Netflix Dec 15 (check region)
+- Poll: Ghibli breakfast, Howl's bacon & eggs or Chihiro's onigiri
+- Quiz: JJK, Gojo's best friend turned foe? (answer Geto)
+- Poll: Naruto sannin, Jiraiya or Tsunade
