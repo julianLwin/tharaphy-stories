@@ -121,3 +121,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Poll: Ghibli breakfast, Howl's bacon & eggs or Chihiro's onigiri
 - Quiz: JJK, Gojo's best friend turned foe? (answer Geto)
 - Poll: Naruto sannin, Jiraiya or Tsunade
+
+## 2026-12-09
+- News: Attack on Titan 3 game launches Thu Dec 10 (PS5, Xbox Series, Switch 2, PC)
+- News: Chainsaw Man Jump Festa 2027 Super Stage Sun Dec 20 (Denji's VA Kikunosuke Toya joins, Assassins Arc focus)
+- Quiz: Demon Slayer, what does Nezuko bite on? (answer bamboo)
+- Poll: Naruto Team 7 or Boruto Team 7?
+- Quiz: South Park, color of Kenny's parka? (answer orange)
