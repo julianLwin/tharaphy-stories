@@ -128,3 +128,9 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Quiz: Demon Slayer, what does Nezuko bite on? (answer bamboo)
 - Poll: Naruto Team 7 or Boruto Team 7?
 - Quiz: South Park, color of Kenny's parka? (answer orange)
+
+## 2026-12-11
+- News: Gege Akutami JUJUTSU KAISEN Final Exhibition, Shinjuku Sumitomo Building Tokyo, Dec 25 – Jan 25 (closed Jan 1)
+- News: all 29 South Park seasons on HBO Max (co-streaming with Paramount+) in the US since Dec 2
+- Vote: AOT, which Survey Corps member next? Armin, Jean, Annie, Reiner
+- Poll: Ghibli cutie, Soot Sprites or Kodama
