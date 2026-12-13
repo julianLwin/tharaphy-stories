@@ -134,3 +134,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - News: all 29 South Park seasons on HBO Max (co-streaming with Paramount+) in the US since Dec 2
 - Vote: AOT, which Survey Corps member next? Armin, Jean, Annie, Reiner
 - Poll: Ghibli cutie, Soot Sprites or Kodama
+
+## 2026-12-13
+- News: Naruto Jump Super Stage Sat Dec 19 (16:55 JST) with Takeuchi, Sugiyama, Nakamura; Project Rasengan, card game news
+- News: Boruto 10th anniversary stage "10 Key Points of the Story Digest" at Jump Festa, Dec 19 & 20, 14:00 JST
+- Poll: One Piece, Zoro or Sanji?
+- Quiz: Ghibli, which movie has Satsuki & Mei? (answer My Neighbor Totoro)
+- Vote: which JJK sorcerer next? Nanami, Maki, Yuta, Todo
