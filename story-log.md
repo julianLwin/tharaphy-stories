@@ -141,3 +141,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Poll: One Piece, Zoro or Sanji?
 - Quiz: Ghibli, which movie has Satsuki & Mei? (answer My Neighbor Totoro)
 - Vote: which JJK sorcerer next? Nanami, Maki, Yuta, Todo
+
+## 2026-12-15
+- News: Demon Slayer first official mobile game "Kengeki" (Aniplex/GungHo) revealed Dec 15, iOS+Android worldwide spring 2027
+- News: all 22 Studio Ghibli films at Fine Arts Theatre Beverly Hills, Dec 18 – Jan 10
+- News: JJK Season 4 info at Jump Festa stage Sat Dec 19, 15:25 JST (1:25am ET), Culling Game cast attending
+- Poll: Genshin 7.3 (Dec 16), Anastasya or Danica?
+- Quiz: Naruto, who leads Team 7? (answer Kakashi)
