@@ -148,3 +148,9 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - News: JJK Season 4 info at Jump Festa stage Sat Dec 19, 15:25 JST (1:25am ET), Culling Game cast attending
 - Poll: Genshin 7.3 (Dec 16), Anastasya or Danica?
 - Quiz: Naruto, who leads Team 7? (answer Kakashi)
+
+## 2026-12-17
+- News: Genshin 7.3 "The World She Loves" (Dec 16), Teyvat's final battle, Anastasya and Danica
+- Poll: Demon Slayer, scariest Upper Moon, Kokushibo or Akaza?
+- Quiz: One Piece, how many swords does Zoro fight with? (answer 3)
+- Quiz: Chainsaw Man, what kind of devil is Pochita? (answer Chainsaw)
