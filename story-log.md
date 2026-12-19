@@ -154,3 +154,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Poll: Demon Slayer, scariest Upper Moon, Kokushibo or Akaza?
 - Quiz: One Piece, how many swords does Zoro fight with? (answer 3)
 - Quiz: Chainsaw Man, what kind of devil is Pochita? (answer Chainsaw)
+
+## 2026-12-19
+- News: Attack on Titan 3 game full MAPPA opening animation released Dec 10 (directed by Arifumi Imai)
+- News: Chainsaw Man Jump Festa Super Stage tonight, Sat Dec 19, 10:25pm ET (Dec 20, 12:25pm JST)
+- Quiz: Spirited Away, Chihiro's new name? (answer Sen)
+- Poll: South Park, Kyle or Cartman as best friend?
+- Poll: Genshin, favorite nation to explore, Liyue or Inazuma
