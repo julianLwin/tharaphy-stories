@@ -161,3 +161,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Quiz: Spirited Away, Chihiro's new name? (answer Sen)
 - Poll: South Park, Kyle or Cartman as best friend?
 - Poll: Genshin, favorite nation to explore, Liyue or Inazuma
+
+## 2026-12-21
+- News: JJK Season 4 "The Culling Game Part 2" first trailer at Jump Festa, premieres October 2027
+- News: ONE PIECE FILM GOD VALLEY, summer 2027 in Japan (adapts God Valley flashback)
+- Quiz: Demon Slayer, who is the Flame Hashira? (answer Rengoku)
+- Poll: Ghibli cozy winter night, My Neighbor Totoro or Kiki's Delivery Service
+- Poll: Naruto, Gaara or Rock Lee, who's cooler?
