@@ -168,3 +168,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Quiz: Demon Slayer, who is the Flame Hashira? (answer Rengoku)
 - Poll: Ghibli cozy winter night, My Neighbor Totoro or Kiki's Delivery Service
 - Poll: Naruto, Gaara or Rock Lee, who's cooler?
+
+## 2026-12-23
+- News: NARUTO: Ninja Duel mobile game (3-ninja teams, 1v1 duels) worldwide 2027, revealed at Naruto Jump Super Stage Dec 19
+- News: Chainsaw Man Assassins Arc new trailer at Jump Festa 2027, tentatively Q3 2027 (Mappa)
+- Poll: South Park sidekick, Timmy or Jimmy?
+- Quiz: AOT, who is humanity's strongest soldier? (answer Levi)
+- Vote: which Ghibli friend next? Ponyo, Haku, Howl, Porco Rosso
