@@ -175,3 +175,10 @@ Every story already made for @tharaphyny_amigurumi. Each scheduled run reads thi
 - Poll: South Park sidekick, Timmy or Jimmy?
 - Quiz: AOT, who is humanity's strongest soldier? (answer Levi)
 - Vote: which Ghibli friend next? Ponyo, Haku, Howl, Porco Rosso
+
+## 2026-12-25
+- News: South Park drops "South America" title, Season 30 = 10 episodes in 2027 (spring + fall), Comedy Central then Paramount+/HBO Max
+- News: Demon Slayer Jump Festa Dec 20 stage gave no Infinity Castle Part 2 update, asked fans to "wait a bit longer" (slider: how patient are you)
+- Poll: Genshin banner day, save primogems or pull on sight?
+- Quiz: JJK, which Gojo student uses Ten Shadows? (answer Megumi)
+- Poll: Ghibli snack night, Ponyo's ham ramen or Pazu's egg on toast
